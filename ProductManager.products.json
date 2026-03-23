@@ -1,0 +1,19 @@
+[{
+  "_id": {
+    "$oid": "69bbd9065983fdc139ad2499"
+  },
+  "name": "Bike",
+  "price": 50000,
+  "quantity": 800,
+  "description": "Royal Enfield",
+  "userId": {
+    "$oid": "69bbc6fa5983fdc139ad2493"
+  },
+  "createdAt": {
+    "$date": "2026-03-19T11:07:50.608Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-19T11:07:50.608Z"
+  },
+  "__v": 0
+}]
